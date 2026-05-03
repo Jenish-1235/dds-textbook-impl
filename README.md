@@ -20,4 +20,4 @@ bash build_and_push.sh <registry_url> <registry_username> <registry_password>
 
 
 ## Contributing
-Feel free to experiment around, produce new alternative understanding and experiments and raise new MRs. To have separations over understanding and keeping tribal knowledge, make a new directory for desired implementation and feel free to contribute into codebase new knowledge.
+Feel free to experiment around, produce new alternative understanding and experiments and raise new MRs. To have separations over understanding and keeping tribal knowledge, make a new directory for desired implementation and feel free to contribute into codebase new knowledge. Make sure to contribute to https://gitlab.com/Jenish-1235/dds-textbook-impl/ for your changes to be reflected in the codebase, as github is direct mirror of this repository.
