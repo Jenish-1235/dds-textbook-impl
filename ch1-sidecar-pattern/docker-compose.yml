@@ -1,0 +1,20 @@
+services:
+  postgres-sidecar:
+    image: postgres:15
+    ports:
+      - 5432:5432
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: postgres
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+  valkey-sidecar:
+    image: valkey:latest
+    ports:
+      - 8080:8080
+    environment:
+      VALKEY_URL: http://valkey:8080
+    volumes:
+      - valkey_data:/var/lib/valkey
+      
